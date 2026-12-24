@@ -2,6 +2,10 @@
 
 Free OpenSource alternative for entertainment bots. For example: TonzBot, AniSmiBot.
 
+* Channel - [@foskai_pro](https://t.me/foskai_bot)
+* Bot - [@foskai_bot](https://t.me/foskai_bot)
+* Manager - [@KaG10S](https://t.me/KaG10S)
+
 # Table of contents
 
 1. [Setup for your profile](#setup-for-your-profile)
